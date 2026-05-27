@@ -1,0 +1,2 @@
+# open-starbridge-website
+Open-Starbridge的网站优化，我们同样欢迎其他组织秉持相同为学生团体发声的目的，进行使用和改动，同时欢迎大家将有趣的创意和想法融入Open-Starbridge的网站建设中
